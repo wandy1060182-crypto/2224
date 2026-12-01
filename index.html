@@ -2020,6 +2020,28 @@
             }
         }
 
+        /* ===== 修正手機首頁主視覺下方過大的空白 ===== */
+        @media (max-width: 800px) {
+            .home-hero {
+                min-height: 0 !important;
+                height: auto !important;
+            }
+
+            .home-hero .hero-copy {
+                padding-bottom: 40px !important;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .home-hero {
+                min-height: 0 !important;
+            }
+
+            .home-hero .hero-copy {
+                padding-bottom: 30px !important;
+            }
+        }
+
         /* ===== 手機版：調整走進各地框圖大小與間距 ===== */
 @media (max-width: 600px) {
 
