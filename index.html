@@ -2090,6 +2090,27 @@
 }
     
 
+    
+        /* ===== 手機版：三個區塊的說明文字分行整齊 ===== */
+        @media (max-width: 600px) {
+            .fisheries-description,
+            .quiz-heading p,
+            .about-heading p {
+                width: 100%;
+                max-width: 320px;
+                margin-left: auto;
+                margin-right: auto;
+                text-align: center;
+                line-height: 1.9;
+                text-wrap: balance;
+            }
+
+            /* 取消「走進各地」原本固定的換行，讓手機依畫面寬度平均分行 */
+            .fisheries-description br {
+                display: none;
+            }
+        }
+
     </style>
 </head>
 
@@ -2753,7 +2774,7 @@
         <div class="copyright-container">
             <div class="copyright-brand">
                 <h2>浪下真相</h2>
-                <p class="copyright-slogan">探索漁業的故事，看見海洋的未來</p>
+                <p class="copyright-slogan">記錄並見證轉型力量</p>
             </div>
 
             <div class="copyright-bottom">
