@@ -657,6 +657,73 @@
             }
         }
 
+        /* ===== 尚銘魚塭 Google 地圖 ===== */
+.map-section {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid #e5eeee;
+}
+
+.map-title {
+    color: #1d5963;
+    font-size: 26px;
+    margin-bottom: 12px;
+    padding-left: 14px;
+    border-left: 5px solid #1d5963;
+}
+
+.map-address {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.map-link {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+    color: #1d5963;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.map-link:hover {
+    color: #347b85;
+}
+
+@media (max-width: 800px) {
+    .map-section {
+        margin-top: 40px;
+    }
+
+    .map-title {
+        font-size: 22px;
+    }
+
+    .map-address {
+        font-size: 14px;
+    }
+
+    .map-container {
+        height: 300px;
+    }
+}
+
     </style> 
 </head> 
  
@@ -830,6 +897,36 @@
                 <p class="article-ending">
                     而對於是否想將所得技術傳授於他人，李尚銘認為，只要有緣，他都願意交換自己的經驗與心得。
                 </p>
+
+                <!-- ===== 尚銘魚塭 Google 地圖 ===== -->
+<section class="map-section">
+
+    <h2 class="map-title">地點資訊</h2>
+
+    <p class="map-address">
+        📍 尚銘魚塭<br>
+        彰化縣芳苑鄉漁港六路北方
+    </p>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=尚銘魚塭%2C彰化縣芳苑鄉漁港六路北方&output=embed"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="尚銘魚塭 Google 地圖">
+        </iframe>
+    </div>
+
+    <a
+        class="map-link"
+        href="https://www.google.com/maps/search/?api=1&query=尚銘魚塭%2C彰化縣芳苑鄉漁港六路北方"
+        target="_blank"
+        rel="noopener noreferrer">
+        📍 點我前往尚銘魚塭
+    </a>
+
+</section>
 
 
             </div>
