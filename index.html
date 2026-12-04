@@ -201,17 +201,6 @@
 
         /* ===== 手機版導覽列 ===== */
         @media (max-width: 600px) {
-            /* 海洋探索小站：說明文字維持一行 */
-.quiz-heading p {
-    white-space: nowrap;
-    width: max-content;
-    max-width: none;
-    font-size: clamp(10px, 2.8vw, 13px);
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-}
-
             .navbar {
                 padding: 0 18px;
             }
@@ -765,7 +754,7 @@
         /* 蛤蠣框圖 */
         .frame-clam {
             --frame-scale: 2.55;
-            --frame-x: 0px;
+            --frame-x: -9px;
             --frame-y: -5px;
         }
 
@@ -2116,15 +2105,10 @@
                 text-wrap: balance;
             }
 
-            .fisheries-description {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
-    line-height: 1.7;
-    max-width: 100%;
-    text-align: center;
-}
+            /* 取消「走進各地」原本固定的換行，讓手機依畫面寬度平均分行 */
+            .fisheries-description br {
+                display: none;
+            }
         }
 
     </style>
@@ -2441,32 +2425,32 @@
             <article class="member-card">
                 <img class="member-photo" src="member1.jpg" alt="成員一照片">
                 <h3>吳尚恩</h3>
-                <div class="member-role">小編 網站架設 採訪拍攝 文字編輯</div>
+                <div class="member-role">小編 網站架設 採訪拍攝</div>
             </article>
             <article class="member-card">
                 <img class="member-photo" src="member2.jpg" alt="成員二照片">
                 <h3>黃心妤</h3>
-                <div class="member-role">小編 網站架設 文字編輯 </div>
+                <div class="member-role">小編 網站架設 採訪拍攝</div>
             </article>
             <article class="member-card">
                 <img class="member-photo" src="member3.jpg" alt="成員三照片">
                 <h3>鄭文書</h3>
-                <div class="member-role">網站架設 文字編輯</div>
+                <div class="member-role">職稱待填</div>
             </article>
             <article class="member-card">
                 <img class="member-photo" src="member4.jpg" alt="成員四照片">
                 <h3>彭昀慧</h3>
-                <div class="member-role">網站架設</div>
+                <div class="member-role">職稱待填</div>
             </article>
             <article class="member-card">
                 <img class="member-photo" src="member5.jpg" alt="成員五照片">
                 <h3>張恩綺</h3>
-                <div class="member-role">攝影 剪輯</div>
+                <div class="member-role">職稱待填</div>
             </article>
             <article class="member-card">
                 <img class="member-photo" src="member6.jpg" alt="成員六照片">
                 <h3>陳姵甄</h3>
-                <div class="member-role">攝影 剪輯</div>
+                <div class="member-role">職稱待填</div>
             </article>
         </div>
     </section>
