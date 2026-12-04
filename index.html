@@ -201,6 +201,17 @@
 
         /* ===== 手機版導覽列 ===== */
         @media (max-width: 600px) {
+            /* 海洋探索小站：說明文字維持一行 */
+.quiz-heading p {
+    white-space: nowrap;
+    width: max-content;
+    max-width: none;
+    font-size: clamp(10px, 2.8vw, 13px);
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
             .navbar {
                 padding: 0 18px;
             }
@@ -2105,10 +2116,15 @@
                 text-wrap: balance;
             }
 
-            /* 取消「走進各地」原本固定的換行，讓手機依畫面寬度平均分行 */
-            .fisheries-description br {
-                display: none;
-            }
+            .fisheries-description {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    line-height: 1.7;
+    max-width: 100%;
+    text-align: center;
+}
         }
 
     </style>
